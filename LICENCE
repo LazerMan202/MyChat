@@ -1,47 +1,157 @@
-MyChat Non-Commercial Licence
+MyChat Website Source Code and Non-Commercial Licence
 
-Copyright (c) 2026 MyChat. All rights reserved.
+Copyright (c) 2026 MyChat / lazerman202
 
-1. Permission
+All rights reserved, subject to the permissions explicitly granted below.
+
+1. Definitions
+
+For this licence:
+
+- MyChat: The original MyChat website and web application.
+- Original Author: The original creator and copyright holder of MyChat.
+- Source Code: The original HTML, CSS, JavaScript, configuration, documentation, and other original code belonging to MyChat.
+- Modified Version: Any copy, fork, adaptation, modification, rebranding, or derivative version incorporating original MyChat Source Code.
+- Commercial Use: Any activity involving MyChat or its Source Code that generates, or is intended to generate, direct or indirect commercial revenue or financial benefit.
+
+2. Permitted Activities
 
 You are permitted to:
 
-- Use MyChat for personal and non-commercial purposes.
-- View and study the source code.
-- Modify the source code.
-- Share the original or modified source code free of charge.
+- Visit and use the original MyChat website.
+- View and study its publicly available Source Code.
+- Copy the Source Code for personal, non-commercial purposes.
+- Modify and customize the website.
+- Create your own Modified Version.
+- Publish and host Modified Versions free of charge.
+- Share links to your own Modified Version.
+- Contribute improvements to the original project.
 
-2. Attribution Requirements
+All activities must comply with the conditions of this licence.
 
-If you redistribute MyChat or a modified version of it, you MUST:
+3. Attribution Requirements
 
-- Give credit to the original MyChat project.
-- Include a link to the original repository: https://github.com/lazerman202/MyChat
-- Clearly state that your version has been modified, if applicable.
-- Clearly state that you are not the original creator.
-- Not claim the original code or project as your own.
+Anyone publishing, hosting, or redistributing a Modified Version MUST:
 
-3. Commercial Restrictions
+1. Credit the original MyChat project.
 
-You may NOT:
+2. Identify the original author as the creator of the original project.
 
-- Sell MyChat or modified versions of MyChat.
-- Charge users for access to MyChat.
-- Use MyChat or its source code for commercial purposes.
-- Make money directly from distributing or operating MyChat.
+3. Include a direct link to the original repository:
+   
+   https://github.com/lazerman202/MyChat
 
-Commercial use requires prior written permission from the copyright holder.
+4. Clearly state that their version is modified and is not the original MyChat project.
 
-4. Ownership
+5. Identify themselves as the creator of their own modifications, not the original website.
 
-The original MyChat project and its source code remain the intellectual property of their original copyright holder.
+6. Preserve the original copyright notices.
 
-Modifications do not transfer ownership of the original code.
+7. Include a copy of this licence.
 
-5. Disclaimer
+Attribution must be reasonably visible and accessible.
 
-MyChat is provided "AS IS", without warranty of any kind. The original copyright holder is not responsible for damages, losses, or problems resulting from the use of this software.
+Removing, hiding, falsifying, or deliberately obscuring original attribution is prohibited.
 
-6. Acceptance
+4. Commercial Use Prohibition
 
-By using, modifying, or distributing MyChat, you agree to the terms of this licence.
+Commercial Use of MyChat, its Source Code, or any Modified Version is prohibited without prior written permission from the Original Author.
+
+This restriction applies to the website itself, its source code, hosted copies, and derivative versions.
+
+Without written permission, you MUST NOT:
+
+- Charge people to visit or access MyChat or a Modified Version.
+- Require payment, subscriptions, memberships, or registration fees for access.
+- Charge for hosting or operating a copy of MyChat.
+- Sell access to a hosted instance.
+- Charge for downloading, copying, or obtaining the Source Code.
+- Generate advertising revenue through a copy or Modified Version.
+- Use paid sponsorships or affiliate arrangements to monetize a copy.
+- Sell or commercially distribute a Modified Version.
+- Bundle MyChat with paid products or services to generate commercial revenue.
+- Charge for installation, customization, maintenance, or support specifically involving MyChat.
+- Use MyChat as part of a commercial service or business without authorization.
+- Use the original Source Code to create a commercial competing product.
+
+Changing the website's name, appearance, domain, hosting provider, payment structure, or distribution method does not automatically exempt an activity from these restrictions.
+
+Providing access for free does not make an otherwise commercial activity non-commercial.
+
+Calling a payment a donation, contribution, service fee, hosting fee, or voluntary payment does not automatically exempt it from this section.
+
+5. Modifications and Ownership
+
+You may modify MyChat for non-commercial purposes.
+
+However:
+
+- The original MyChat Source Code remains the property of its original copyright holder.
+- Modifying the website does not transfer ownership of the original code.
+- You may claim ownership of your independently created modifications.
+- You may not claim authorship of the original MyChat project.
+- You may not remove or alter original copyright notices to misrepresent ownership.
+
+This licence does not give you ownership of the MyChat name, branding, or identity.
+
+6. Hosting and Redistribution
+
+You may host and publish a copy or Modified Version of MyChat, provided that:
+
+- Access is provided without commercial payment or monetization.
+- All attribution requirements are followed.
+- This licence is included or made readily accessible.
+- The website is clearly identified as an unofficial copy or modification.
+- You do not imply that your website is officially operated, maintained, or endorsed by the Original Author.
+
+You may not place additional licensing restrictions on the original MyChat Source Code that conflict with this licence.
+
+7. Third-Party Services and Materials
+
+This licence applies only to original materials owned or controlled by the MyChat copyright holder.
+
+Third-party services, including Firebase, and third-party libraries, frameworks, images, and other materials remain subject to their respective terms and licences.
+
+This licence does not grant ownership of or additional rights to third-party services.
+
+8. No Warranty or Liability
+
+MyChat is provided "AS IS", without warranties of any kind, express or implied.
+
+The Original Author does not guarantee that MyChat will always function, remain available, or be free from errors or security issues.
+
+To the extent permitted by applicable law, the Original Author is not liable for damages or losses resulting from the use, modification, hosting, or distribution of MyChat.
+
+Nothing in this section excludes liability that cannot legally be excluded.
+
+9. Termination of Permissions
+
+Permission granted under this licence automatically terminates if you violate its conditions.
+
+Upon termination, you must stop the unauthorized use, hosting, modification, or redistribution of MyChat.
+
+Permission may be reinstated through written authorization from the Original Author.
+
+Termination does not eliminate legal obligations or liabilities arising from previous violations.
+
+10. Licence Changes
+
+The Original Author may publish updated versions of this licence.
+
+Each copy of MyChat remains subject to the licence version applicable to its distribution, unless otherwise agreed in writing or required by applicable law.
+
+11. Acceptance
+
+By copying, modifying, hosting, publishing, or redistributing MyChat Source Code, you acknowledge that you have read and agree to the conditions of this licence.
+
+If you do not agree to these conditions, you are not granted permission to exercise the rights described in this licence.
+
+---
+
+Project: MyChat
+
+Original Repository: https://github.com/lazerman202/MyChat
+
+Copyright: 2026 MyChat / LazerMan202
+
+Licence: MyChat Website Source Code and Non-Commercial Licence
